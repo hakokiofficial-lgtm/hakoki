@@ -1,8 +1,8 @@
 {
-  "version": "0.2.3",
-  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.2.3/HAKOKI-Setup-0.2.3.exe",
-  "sha256": "dec2f22911d5c51c2bb379f026733f81169b969e255868a2c08998b354ea6408",
-  "notes": "修正更新通知中文亂碼；更新檢查改為取最新版本；內建工具參數修正。",
+  "version": "0.2.4",
+  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.2.4/HAKOKI-Setup-0.2.4.exe",
+  "sha256": "804c4448b322b5829f0f2964246b39b7599b5ec262d603a8f11af332b0972098",
+  "notes": "修正側欄點工具名稱無反應；新手導覽文案與官網一致。",
   "released": "2026-12-08",
   "size": "114.2 MB"
 }
