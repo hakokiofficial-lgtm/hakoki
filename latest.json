@@ -1,7 +1,7 @@
 {
   "version": "0.2.0",
   "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.2.0/HAKOKI-Setup-0.2.0.exe",
-  "sha256": "﻿28cd48ada99faeb9cb7378205274de524a0222421fc62c17bade017a0e2035c4",
+  "sha256": "28cd48ada99faeb9cb7378205274de524a0222421fc62c17bade017a0e2035c4",
   "notes": "修正多開造成的快取錯誤、更新檢查三段備援、帳號與還原點頁面錯誤、奶蛙渲染與素材裁切。",
   "released": "2026-12-08",
   "size": "114.2 MB"
