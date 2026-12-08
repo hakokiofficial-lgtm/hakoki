@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.3.0/HAKOKI-Setup-0.3.0.exe",
-  "sha256": "b0ff4817fdd0774e73af43518dc4a5988e647f9e18a7b073a3b1c42d0b51bc24",
-  "notes": "移除桌寵（奶蛙）功能與相關頁面；啟動時不再自動開啟任何寵物視窗。",
-  "released": "2026-12-08",
-  "size": "113.1 MB"
+  "version": "0.3.1",
+  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.3.1/HAKOKI-Setup-0.3.1.exe",
+  "sha256": "757823196ca40149014ce83e33db5a31e5897dfdaa4886ab06829a38839206a9",
+  "notes": "移除 naiwa；桌寵改為柴犬（可直接開關）；修正寫死路徑與空 catch；圖片壓縮。",
+  "released": "2026-12-09",
+  "size": "204.8 MB"
 }
