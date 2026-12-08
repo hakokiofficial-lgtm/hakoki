@@ -1,8 +1,8 @@
 {
-  "version": "0.2.5",
-  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.2.5/HAKOKI-Setup-0.2.5.exe",
-  "sha256": "bd19aaae3d98f31c6985974798edb89a50e41537ef47c330373c8ef41efbae49",
-  "notes": "使用情境可實際套用（4 組）；首頁數字與更新紀錄修正；側欄與開關狀態同步修正。",
+  "version": "0.3.0",
+  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.3.0/HAKOKI-Setup-0.3.0.exe",
+  "sha256": "b0ff4817fdd0774e73af43518dc4a5988e647f9e18a7b073a3b1c42d0b51bc24",
+  "notes": "移除桌寵（奶蛙）功能與相關頁面；啟動時不再自動開啟任何寵物視窗。",
   "released": "2026-12-08",
-  "size": "114.2 MB"
+  "size": "113.1 MB"
 }
