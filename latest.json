@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.3.2/HAKOKI-Setup-0.3.2.exe",
-  "sha256": "438b31666239896caf48227aea125f230d09658063ff8e1fe17fc853a65f028d",
-  "notes": "新增桌寵管理（柴犬整合包，可直接開關）；安裝檔精簡 204.8→185.3 MB。",
+  "version": "0.3.4",
+  "url": "https://github.com/hakokiofficial-lgtm/hakoki/releases/download/v0.3.4/HAKOKI-Setup-0.3.4.exe",
+  "sha256": "254cc26f1d4daa6364abc9cf469957d1a34e42d62e69d73e4b0006b4dae68b56",
+  "notes": "新增使用時數統計（分潤地基）；移除 8 個開發測試頁。",
   "released": "2026-12-09",
-  "size": "185.3 MB"
+  "size": "190.1 MB"
 }
